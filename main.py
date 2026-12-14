@@ -5,8 +5,8 @@ import os
 import shutil
 
 LINE = (
-    "Sorry I'm late — the self-checkout accused me of stealing my own "
-    "tote bag, and it took a manager, two receipts and a small trial to clear me."
+    "Sorry I'm late — the self-checkout flagged my own tote bag, and "
+    "clearing my name took two managers, a supervisor key, and a full bag frisking."
 )
 
 
